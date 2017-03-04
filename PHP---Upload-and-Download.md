@@ -3,7 +3,7 @@
 <br>
 Things to change:
 <br>
-**Line 13**: Use your own domain name and folder name (see here)
+**Line 13**: Use your own domain name and folder name (see HOME)
 <br>
 **Line 44 and 76**: Use the table name you created before
 <br>
