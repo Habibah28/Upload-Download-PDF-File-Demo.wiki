@@ -9,8 +9,6 @@ Things to change:
 <br>
 <br>
 ***
-<br>
-<br>
 [GetPDF.php](https://github.com/Habibah28/Upload-Download-PDF-File-Demo/blob/master/getPDF.php)
 <br>
 <br>
