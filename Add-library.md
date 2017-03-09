@@ -3,11 +3,11 @@ In this project, the library used are Material File Picker and Android Upload Se
 Step 1: Open application level of Gradle file<br>
 Step 2: Add these codes<br>
 <br>
-    repositories {
+    `repositories {
             maven {
                 url "http://dl.bintray.com/lukaville/maven"
             }
-        }
+        }`
 <br>
 Step 3: Add these in dependencies<br>
 <br>
