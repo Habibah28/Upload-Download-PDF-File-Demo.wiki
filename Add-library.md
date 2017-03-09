@@ -11,8 +11,8 @@ Step 2: Add these codes<br>
 <br>
 Step 3: Add these in dependencies<br>
 <br>
-    compile 'com.nbsp:library:1.2'
-    compile 'net.gotev:uploadservice:3.2'
+`    compile 'com.nbsp:library:1.2'`
+    `compile 'net.gotev:uploadservice:3.2'`
 <br>
 Note: The version may be changed by the time you read this so please refer the libraries page for latest version.<br>
 <br>
